@@ -1,0 +1,59 @@
+{
+  "expo": {
+    "name": "Kept",
+    "slug": "kept-app",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "automatic",
+    "backgroundColor": "#E4E6E5",
+    "android": {
+      "package": "com.kept.localvault",
+      "adaptiveIcon": {
+        "backgroundColor": "#1F6F5F"
+      },
+      "permissions": [
+        "CAMERA",
+        "READ_EXTERNAL_STORAGE",
+        "WRITE_EXTERNAL_STORAGE",
+        "READ_CALENDAR",
+        "WRITE_CALENDAR",
+        "POST_NOTIFICATIONS",
+        "SCHEDULE_EXACT_ALARM",
+        "com.android.alarm.permission.SET_ALARM"
+      ],
+      "blockedPermissions": [
+        "android.permission.INTERNET"
+      ]
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.kept.localvault",
+      "infoPlist": {
+        "NSCameraUsageDescription": "Kept uses your camera to capture photos of receipts, warranties, and reminders locally on your device.",
+        "NSPhotoLibraryUsageDescription": "Kept accesses your photo library so you can attach images to local reminders.",
+        "NSCalendarsUsageDescription": "Kept can add your reminders to your device calendar when you tap Add to Calendar."
+      }
+    },
+    "plugins": [
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Kept accesses your photos to save them locally in your vault.",
+          "cameraPermission": "Kept uses the camera to snap receipts, warranty cards, and notes."
+        }
+      ],
+      [
+        "expo-notifications",
+        {
+          "color": "#1F6F5F"
+        }
+      ],
+      [
+        "expo-calendar",
+        {
+          "calendarPermission": "Kept uses your calendar to add reminder events when requested."
+        }
+      ]
+    ]
+  }
+}
